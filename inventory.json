@@ -1,40 +1,42 @@
 {
   "dealership": "Destination Burnaby Honda Happy Honda",
-  "generated_at": "2026-11-18T20:24:16",
-  "vehicle_count": 233,
+  "generated_at": "2026-12-10T14:53:43",
+  "vehicle_count": 241,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2009 Mazda CX-7 GT AWD - WELL MAINTAINED - FULLY LOADED!",
-      "vin": "JM3ER293690227671",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/2be36e6f222e.html",
-      "year": 2009,
-      "make": "Mazda",
-      "model": "CX-7 GT AWD - WELL MAINTAINED - FULLY LOADED!",
+      "name": "2008 Lexus ES ES350 Luxury - WELL MAINTAINED - LUXURIOUS!",
+      "vin": "JTHBJ46G882172633",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/f2ce700b63ee.html",
+      "year": 2008,
+      "make": "Lexus",
+      "model": "ES",
       "condition": "used",
-      "price": 9995.0,
+      "price": 12498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2011 BMW 3 Series Sedan xDrive - STYLISH - WELL MAINTAINED - AWD!",
+      "name": "2011 BMW 3 Series Sedan 328i xDrive - STYLISH - WELL MAINTAINED - AWD!",
       "vin": "WBAPK7C51BA818274",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/b469d5a46b1a.html",
       "year": 2011,
       "make": "BMW",
       "model": "3 Series",
       "condition": "used",
-      "price": 11995.0,
+      "price": 10998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Honda Civic Coupe EX",
+      "name": "2012 Honda Civic Coupe EX - STYLISH COUPE - HONDA RELIABILITY!",
       "vin": "2HGFG3B56CH003731",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/ea2af32bc221.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/40e3be102d40.html",
       "year": 2012,
       "make": "Honda",
       "model": "Civic",
-      "condition": "used"
+      "condition": "used",
+      "price": 12495.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2012 Nissan Altima 2.5 SL - LEATHER INTERIOR - WELL MAINTAINED!",
@@ -44,18 +46,40 @@
       "make": "Nissan",
       "model": "Altima",
       "condition": "used",
-      "price": 9995.0,
+      "price": 7995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Honda Civic Sedan 4dr CVT LX-RELIABLE-ULTRA LOW MILEAGE-SAFETY INSP.",
-      "vin": "2HGFB2F42EH030714",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/0cbe44fec733.html",
+      "name": "2012 Volkswagen Golf Comfortline TDI - DIESEL - HATCHBACK PRACTICALITY!",
+      "vin": "WVWDM7AJ0CW034656",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/bffcf4e31b8f.html",
+      "year": 2012,
+      "make": "Volkswagen",
+      "model": "Golf",
+      "condition": "used",
+      "price": 13998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Honda Civic Sedan EX CVT - WELL MAINTAINED - LOW MILEAGE!",
+      "vin": "2HGFB2F55EH020848",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/dfdd999799ca.html",
       "year": 2014,
       "make": "Honda",
-      "model": "Civic Sedan 4dr CVT LX-RELIABLE-ULTRA LOW MILEAGE-SAFETY INSP.",
+      "model": "Civic",
       "condition": "used",
-      "price": 15995.0,
+      "price": 17498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Honda CR-V EX-L AWD - WELL EQUIPPED - LEATHER INTERIOR!",
+      "vin": "2HKRM4H73FH132041",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/a4ba163e7422.html",
+      "year": 2015,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 18495.0,
       "price_currency": "CAD"
     },
     {
@@ -66,18 +90,7 @@
       "make": "Mercedes-Benz",
       "model": "CLA",
       "condition": "used",
-      "price": 21495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Honda Fit EX-L - NAVIGATION - LEATHER INTERIOR!",
-      "vin": "3HGGK5H8XGM101720",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/6fad563270d9.html",
-      "year": 2016,
-      "make": "Honda",
-      "model": "Fit",
-      "condition": "used",
-      "price": 18995.0,
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -88,18 +101,18 @@
       "make": "Honda",
       "model": "Civic",
       "condition": "used",
-      "price": 20995.0,
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Hyundai Santa Fe Sport SE AWD - UPGRADED TRIM – LEATHER COMFORT!",
-      "vin": "5NMZUDLB0HH040025",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/9e6503fcca1a.html",
+      "name": "2017 Hyundai Tucson Luxury AWD - FULLY LOADED!",
+      "vin": "KM8J3CA45HU382427",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/2d73b65fd348.html",
       "year": 2017,
       "make": "Hyundai",
-      "model": "Santa Fe",
+      "model": "Tucson",
       "condition": "used",
-      "price": 16995.0,
+      "price": 14995.0,
       "price_currency": "CAD"
     },
     {
@@ -110,7 +123,7 @@
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used",
-      "price": 19995.0,
+      "price": 19498.0,
       "price_currency": "CAD"
     },
     {
@@ -136,6 +149,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2018 Mercedes-Benz B-Class B250 4MATIC - SPORTS TOURER - HATCHBACK PRACTICALITY!",
+      "vin": "WDDMH4GB2JJ460481",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/5b1b27d17457.html",
+      "year": 2018,
+      "make": "Mercedes-Benz",
+      "model": "B-Class B250 4MATIC - SPORTS TOURER - HATCHBACK PRACTICALITY!",
+      "condition": "used",
+      "price": 13995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 Nissan Rogue SL AWD - UPGRADED INTERIOR - LOW KM!",
       "vin": "5N1AT2MV4JC738845",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/c194dcaf26f0.html",
@@ -143,18 +167,18 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 20495.0,
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Toyota C-HR XLE PREMIUM- PRACTICAL SIZE - 4 X WINTER TIRES",
-      "vin": "NMTKHMBX2JR001344",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/78caf274c0f4.html",
-      "year": 2018,
-      "make": "Toyota",
-      "model": "C-HR",
+      "name": "2019 Honda Civic Sedan Touring CVT - FULLY LOADED!",
+      "vin": "2HGFC1F92KH102896",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/22eab019e842.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Civic",
       "condition": "used",
-      "price": 18995.0,
+      "price": 23995.0,
       "price_currency": "CAD"
     },
     {
@@ -165,7 +189,29 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 27995.0,
+      "price": 26998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 BMW 3 Series Sedan 330i xDrive - SPORTY - LUXURIOUS - AWD!",
+      "vin": "3MW5R7J09L8B26772",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/1999b451c52f.html",
+      "year": 2020,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Chevrolet Traverse RS AWD - THREE ROW COMFORT!",
+      "vin": "1GNEVJKW3LJ162774",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/9600e7acf8eb.html",
+      "year": 2020,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "used",
+      "price": 30995.0,
       "price_currency": "CAD"
     },
     {
@@ -180,28 +226,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Nissan Kicks SV FWD - SPORTY- URBAN CROSSOVER!",
-      "vin": "3N1CP5CV7LL541554",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/729c186b9b31.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 16995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Nissan Rogue AWD SV - VERSATILE - SAFETY ASSIST!",
-      "vin": "5N1AT2MV3LC724518",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/9cdce31f1743.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 17495.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Porsche Cayenne S Coupe AWD - SPORTY UTILITY - COUPE DESIGN!",
       "vin": "WP1BB2AY5LDA57860",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/cac1bd566717.html",
@@ -209,7 +233,7 @@
       "make": "Porsche",
       "model": "Cayenne",
       "condition": "used",
-      "price": 61998.0,
+      "price": 58999.0,
       "price_currency": "CAD"
     },
     {
@@ -220,7 +244,7 @@
       "make": "Subaru",
       "model": "WRX",
       "condition": "used",
-      "price": 37995.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -235,17 +259,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota RAV4 XLE AWD - PRACTICAL - WELL EQUIPPED!",
-      "vin": "2T3R1RFV2LW136948",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/30856b1f6964.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 26995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Volkswagen Tiguan Highline 4MOTION - FENDER AUDIO - PREMIUM!",
       "vin": "3VV4B7AX8LM052477",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/73b2277ab79f.html",
@@ -257,17 +270,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 BMW 3 Series Sedan 330i xDrive - AWD - NAVI - LUXURIOUS!",
-      "vin": "3MW5R7J09M8C06722",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/2a71625cb1de.html",
-      "year": 2021,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "used",
-      "price": 27498.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 BMW X1 xDrive28i - LOW KM- NO CLAIMS - CARPLAY!",
       "vin": "WBXJG9C00M5T59568",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/5d39c8e9a76c.html",
@@ -275,7 +277,7 @@
       "make": "BMW",
       "model": "X1",
       "condition": "used",
-      "price": 23995.0,
+      "price": 21999.0,
       "price_currency": "CAD"
     },
     {
@@ -286,7 +288,29 @@
       "make": "BMW",
       "model": "X3",
       "condition": "used",
-      "price": 27995.0,
+      "price": 26498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Honda CR-V Sport AWD - CERTIFIED - VERSATILE!",
+      "vin": "2HKRW2H40MH220661",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/5928ff26b5bf.html",
+      "year": 2021,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 29495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Honda CR-V Sport AWD - CERTIFIED - PRACTICAL!",
+      "vin": "2HKRW2H40MH230459",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/12566f7a4efb.html",
+      "year": 2021,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 27495.0,
       "price_currency": "CAD"
     },
     {
@@ -301,6 +325,61 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Volkswagen Jetta GLI GLI DSG - SPORTY - FUN TO DRIVE!",
+      "vin": "3VW6T7BU4MM022058",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/5510531a4e76.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Jetta GLI",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda Accord Hybrid Touring",
+      "vin": "1HGCV3F91NA800346",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/485ce7792892.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "Accord Hybrid",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda Civic Sedan Sport CVT - WELL EQUIPPED - CERTIFIED!",
+      "vin": "2HGFE2F52NH124057",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/451df5e4f5d3.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda Pilot TrailSport AWD - CERTIFIED - RUGGED - 3 ROW!",
+      "vin": "5FNYF6H84NB503182",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/7a76b7312c8c.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "Pilot",
+      "condition": "used",
+      "price": 33995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Lexus ES Hybrid Hybrid - QUIET RIDE - PLUSH INTERIOR - FUEL EFFICIENT!",
+      "vin": "58AB21B1XNU013230",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/0bee467767cc.html",
+      "year": 2022,
+      "make": "Lexus",
+      "model": "ES Hybrid Hybrid",
+      "condition": "used",
+      "price": 42495.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Mercedes-Benz GLA 4MATIC - LUXURIOUS - COMPACT PRACTICALITY!",
       "vin": "W1N4N4HBXNJ358474",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/f282b85244a6.html",
@@ -312,36 +391,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Acura MDX A-Spec - SH-AWD - FULLY LOADED - 3 ROW!",
-      "vin": "5J8YE1H01PL802971",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/555e291b8b14.html",
-      "year": 2023,
-      "make": "Acura",
-      "model": "MDX",
-      "condition": "used",
-      "price": 49995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 BMW iX xDrive40 - ZERO EMISSION - LUXURIOUS!",
-      "vin": "WB513CF0XPCM57973",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/8bd24c978cea.html",
-      "year": 2023,
-      "make": "BMW",
-      "model": "iX",
-      "condition": "used",
-      "price": 56495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Honda CR-V EX-L AWD - CERTIFIED - PRACTICAL!",
-      "vin": "2HKRS4H72PH107459",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/9263b219efb4.html",
+      "name": "2023 Honda HR-V LX AWD - CERTIFIED - PRACTICAL!",
+      "vin": "3CZRZ2H37PM109886",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/f3a62de820a0.html",
       "year": 2023,
       "make": "Honda",
-      "model": "CR-V",
+      "model": "HR-V",
       "condition": "used",
-      "price": 33995.0,
+      "price": 28495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda Odyssey Touring - CERTIFIED - FAMILY FRIENDLY!",
+      "vin": "5FNRL6H85PB501375",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/798a3bb8ec74.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 40995.0,
       "price_currency": "CAD"
     },
     {
@@ -356,6 +424,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Mazda Mazda3 Sport GS AWD - LUXURY PKG - MEMORY SEAT - LEATHER!",
+      "vin": "JM1BPBLMXP1618851",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/5049bf19c3b9.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Mitsubishi Eclipse Cross SEL S-AWC - STYLISH - AWD COMFORT!",
       "vin": "JA4ATVAA0PZ608794",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/73ad16c418a3.html",
@@ -364,6 +443,28 @@
       "model": "Eclipse Cross",
       "condition": "used",
       "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Sienna Limited AWD - HYBRID EFFICIENCY - FAMILY HAULER!",
+      "vin": "5TDGSKFC3PS098213",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/d53db66d310e.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 58995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X1 xDrive28i - SPORTY LUXURY - WELL EQUIPPED!",
+      "vin": "WBX73EF03R5Z85276",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/a06bf3151b44.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X1",
+      "condition": "used",
+      "price": 40995.0,
       "price_currency": "CAD"
     },
     {
@@ -389,25 +490,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Bronco Big Bend 4x4 - RUGGED - OFFROAD READY!",
-      "vin": "1FMDE7BH8RLA52496",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/2e02914da5d4.html",
+      "name": "2024 Honda Civic Hatchback Sport CVT - CERTIFIED - HPD ACCESSORIES!",
+      "vin": "19XFL1H86RE401767",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/154f0aceb05c.html",
       "year": 2024,
-      "make": "Ford",
-      "model": "Bronco",
+      "make": "Honda",
+      "model": "Civic",
       "condition": "used",
-      "price": 41995.0,
+      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Maverick Tremor Supercrew - RUGGED - COMPACT TRUCK!",
-      "vin": "3FTTW8C98RRA14536",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/2a5d41079482.html",
+      "name": "2024 Honda Civic Sedan EX CVT - CERTIFIED - PRACTICAL - GREAT DAILY DRIVER!",
+      "vin": "2HGFE2F35RH115115",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/80ccb2fc1747.html",
       "year": 2024,
-      "make": "Ford",
-      "model": "Maverick",
+      "make": "Honda",
+      "model": "Civic",
       "condition": "used",
-      "price": 31495.0,
+      "price": 27995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Honda Civic Si Sedan Si - MANUAL - SPORTY COMPACT - CERTIFIED!",
+      "vin": "2HGFE1E54RH080046",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/e72f0614ab8e.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 33995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Honda CR-V Hybrid EX-L AWD - CERTIFIED - HYBRID EFFICIENCY!",
+      "vin": "2HKRS6H75RH210048",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/aa568c8207f3.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
@@ -418,7 +541,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 25495.0,
+      "price": 24495.0,
       "price_currency": "CAD"
     },
     {
@@ -440,29 +563,18 @@
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 23495.0,
+      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru BRZ Sport-tech Manual - ENTHUSIAST'S CAR - RWD FUN!",
-      "vin": "JF1ZDBE16R9701522",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/8c2705b92636.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "BRZ",
-      "condition": "used",
-      "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota GR86 Premium Manual - RWD FUN - SPORTY - LOW KM!",
-      "vin": "JF1ZNBE16R9759157",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/9df14e13576f.html",
+      "name": "2024 Toyota Tundra Limited - TRD 4x4 -SERVICED WITH 4 NEW TIRES!!!",
+      "vin": "5TFJA5DA0RX180974",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/2eb722f0c34c.html",
       "year": 2024,
       "make": "Toyota",
-      "model": "GR86",
+      "model": "Tundra",
       "condition": "used",
-      "price": 34995.0,
+      "price": 48495.0,
       "price_currency": "CAD"
     },
     {
@@ -484,84 +596,62 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "used",
-      "price": 22995.0,
+      "price": 21998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Sedan Hybrid Sport Touring eCVT - FULLY LOADED - FUEL EFFICIENT",
-      "vin": "2HGFE4F86SH003694",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/4f8041fd0378.html",
+      "name": "2025 Honda Civic Sedan LX - CERTIFIED - LOW MILEAGE!",
+      "vin": "2HGFE2F21SH107610",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/92abcb7ff1f6.html",
       "year": 2025,
       "make": "Honda",
-      "model": "Civic Hybrid",
+      "model": "Civic",
       "condition": "used",
-      "price": 33998.0,
+      "price": 25495.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Sedan Hybrid Sport Touring eCVT - FULLY LOADED - GREY INTERIOR!",
-      "vin": "2HGFE4F80SH004601",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/fae7c218bfe0.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "used",
-      "price": 34995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V Hybrid EX-L AWD - HYBRID EFFICIENCY - WELL EQUIPPED!",
-      "vin": "2HKRS6H75SH213828",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/e2bb24c08c71.html",
+      "name": "2025 Honda CR-V Hybrid EX-L AWD - HYBRID EFFICIENCY - VERSATILE SUV!",
+      "vin": "2HKRS6H76SH209318",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/f0c58145e598.html",
       "year": 2025,
       "make": "Honda",
       "model": "CR-V",
+      "condition": "used",
+      "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Jeep Wrangler Sahara Limited - 4X4 - RUGGED OFFROAD CAPABILITY!",
+      "vin": "1C4PJXEG6SW633516",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/4d58088f6c5a.html",
+      "year": 2025,
+      "make": "Jeep",
+      "model": "Wrangler",
       "condition": "used",
       "price": 41995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda CR-V LX AWD - LOW MILEAGE - PRACTICAL!",
-      "vin": "2HKRS4H23SH112134",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/368f344b234e.html",
+      "name": "2025 Mazda CX-5 GT AWD - FULLY LOADED - I-ACTIVSENSE SAFETY!",
+      "vin": "JM3KFBDM0S0551524",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/deed72e604f0.html",
       "year": 2025,
-      "make": "Honda",
-      "model": "CR-V",
+      "make": "Mazda",
+      "model": "CX-5",
       "condition": "used",
-      "price": 32995.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick Lobo Supercrew - SPORTY TRUCK - UNIQUE COMBO!",
-      "vin": "3FTCW8TA6TRA71125",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/437fc5203454.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "used",
-      "price": 41998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L AWD - LIKE NEW - FUEL EFFICIENT!",
+      "name": "2026 Honda CR-V Hybrid EX-L AWD - CERTIFIED - FUEL EFFICIENT!",
       "vin": "2HKRS6H75TH206783",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/95a8313ae553.html",
       "year": 2026,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport AWD - LIKE NEW - HONDA SENSING!",
-      "vin": "2HKRS4H56TH111944",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/3acd97e42a05.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 41995.0,
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
