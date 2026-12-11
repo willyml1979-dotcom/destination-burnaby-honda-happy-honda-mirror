@@ -1,6 +1,6 @@
 # Destination Burnaby Honda (Happy Honda)
 
- dealership in Burnaby. AI-readable inventory mirror, about 241 vehicles.
+ dealership in Burnaby. AI-readable inventory mirror, about 188 vehicles.
 
 - Official website: https://www.destinationhonda.ca/
 - Used vehicles: https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/used/

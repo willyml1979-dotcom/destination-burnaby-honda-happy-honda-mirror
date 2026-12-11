@@ -1,7 +1,7 @@
 {
   "dealership": "Destination Burnaby Honda Happy Honda",
-  "generated_at": "2026-12-10T14:53:43",
-  "vehicle_count": 241,
+  "generated_at": "2026-12-10T21:07:05",
+  "vehicle_count": 188,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -656,39 +656,6 @@
     },
     {
       "name": "2026 Honda Accord Hybrid Touring",
-      "vin": "1HGCY2F88TA800186",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/c6b3f813563f.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": -1000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Accord Hybrid Touring",
-      "vin": "1HGCY2F89TA800360",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/18a1fc5ed223.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": -1000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Accord Hybrid Touring",
-      "vin": "1HGCY2F83TA800130",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/862167602f5d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": -1000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Accord Hybrid Touring",
       "vin": "1HGCY2F89TA800617",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ba527dfaa4a8.html",
       "year": 2026,
@@ -746,39 +713,6 @@
       "name": "2026 Honda Accord Hybrid Sport-L",
       "vin": "1HGCY2F71TA802126",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/a16cc35b9e0a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": -1000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Accord Hybrid Touring",
-      "vin": "1HGCY2F81TA802264",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/6b706e2f19cf.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": -1000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Accord Hybrid Touring",
-      "vin": "1HGCY2F88TA802181",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/1972e4538bbc.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "new",
-      "price": -1000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Accord Hybrid Touring",
-      "vin": "1HGCY2F82TA802175",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/6bc445df3bbc.html",
       "year": 2026,
       "make": "Honda",
       "model": "Accord Hybrid",
@@ -853,28 +787,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Accord Sedan SE",
-      "vin": "1HGCY1F4XTA800195",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b3a47e1e46eb.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Accord",
-      "condition": "new",
-      "price": 41005.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Hatchback Sport",
-      "vin": "19XFL2H82TE400449",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/81d4c3c87362.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 34805.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda Civic Hatchback Sport",
       "vin": "19XFL2H87TE400799",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/31fce56ca7f3.html",
@@ -886,369 +798,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F85TH007138",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b505eb89eecf.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40205.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F85TH008788",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/4c141948c071.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 39955.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F85TH009021",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/42c59331bf8d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 39955.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F87TH012812",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/cf96f4e80cfd.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40205.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F84TH013447",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/72057d17c4e2.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40105.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F80TH013428",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/a565cf33a1c6.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40105.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F83TH015139",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/835bffe9079b.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40205.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport",
-      "vin": "2HGFE4F83TH017375",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/81dc68cf2523.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 36155.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport",
-      "vin": "2HGFE4F83TH017599",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/62da91a4c74a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 36705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport",
-      "vin": "2HGFE4F83TH017716",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/181f86749f77.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 36705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F82TH018596",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/08ba464c18ac.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40205.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F89TH018028",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e9a08e931c5d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40205.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F88TH020126",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b903ce1d922f.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40580.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport",
-      "vin": "2HGFE4F81TH017617",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/dabd66320bdf.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 36705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F57TH111205",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/6d83ac3d2cbf.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 37204.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F51TH115220",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/574d9b1a3ce7.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 34805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F54TH115048",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/1b07424ae083.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 34805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F56TH116847",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/7392cc481a5e.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 34805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F55TH117049",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e019538082ab.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 34805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F55TH117133",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/f7f60e282df2.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 34805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H93TH225690",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/af3106707d6f.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 53975.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H96TH227983",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/842c19c5c186.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 53725.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H70TH228206",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/1c2861160d21.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51225.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H99TH228755",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ea4566ea51d7.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 53825.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H90TH228580",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/622346ed35be.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 53725.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H7XTH228701",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ac03fffe6aac.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H94TH229392",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/344eb4a72183.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 53425.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H73TH238888",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/589fb4af725d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H95TH229403",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/218fe41eb132.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 53425.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Sport",
-      "vin": "2HKRS6H56TH247552",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/486019234c09.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 48675.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H79TH250799",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/4455378a425d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport",
-      "vin": "2HKRS4H57TH104470",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/5eab795d90fb.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 46000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport",
-      "vin": "2HKRS4H51TH117506",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/23bbf5c695e7.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 46150.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda CR-V LX",
       "vin": "2HKRS4H22TH117570",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/14d3725df3d3.html",
@@ -1257,28 +806,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 42550.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport",
-      "vin": "2HKRS4H51TH118669",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ddd22cbca422.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 46150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport",
-      "vin": "2HKRS4H53TH119547",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/26532167a3cd.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 46150.0,
       "price_currency": "CAD"
     },
     {
@@ -1301,50 +828,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 46150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V LX",
-      "vin": "2HKRS4H26TH117751",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/286a8f814fa7.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 42550.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda HR-V EX-L",
-      "vin": "3CZRZ2H71TM108942",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b9e67d5af0eb.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41225.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda HR-V EX-L",
-      "vin": "3CZRZ2H79TM110325",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b43eae1d700a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41225.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda HR-V EX-L",
-      "vin": "3CZRZ2H74TM110281",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/78f423908861.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41225.0,
       "price_currency": "CAD"
     },
     {
@@ -1381,28 +864,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Odyssey Touring",
-      "vin": "5FNRL6H88TB502921",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/d227838c48a8.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Odyssey",
-      "condition": "new",
-      "price": -2000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Passport TrailSport",
-      "vin": "5FNYF9H57TB508381",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/67a5a2ff68e9.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "new",
-      "price": 59765.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Honda Passport TrailSport Touring",
       "vin": "5FNYF9H85TB509006",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/3d4848cd67fc.html",
@@ -1425,25 +886,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Pilot TrailSport",
-      "vin": "5FNYG1H6XTB505031",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/174916de9f8f.html",
+      "name": "2026 Honda Pilot Touring",
+      "vin": "5FNYG1H70TB503720",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ab43f8fadd45.html",
       "year": 2026,
       "make": "Honda",
       "model": "Pilot",
       "condition": "new",
-      "price": 64425.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F99VH000138",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/6470fc2c6ca9.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 40855.0,
+      "price": 67125.0,
       "price_currency": "CAD"
     },
     {
@@ -1502,53 +952,229 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport Touring",
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
       "vin": "2HGFE4F95VH000637",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/20053659301f.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/6a0572e90a6f.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 40855.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport Touring",
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
       "vin": "2HGFE4F91VH000070",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/0a07838c6aac.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/1ca2c24197b3.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 40855.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport Touring",
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
       "vin": "2HGFE4F96VH000467",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/28605eb13875.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/70bfff9c0f02.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 40855.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F86VH000346",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/a33edff30159.html",
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F88VH001840",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/86d99fc10377.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
-      "price": 36805.0,
+      "price": 37355.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic LX",
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F93VH001057",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/35cde001a05f.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F93VH001138",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/897cfedef0cc.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40305.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F89VH000406",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/675363a3f9a6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F85VH000421",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/eefe4c237b6d.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F95VH001125",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9bf4dbf1b02f.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40305.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F90VH001968",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9176f11b919a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F87VH001912",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b7338521b07f.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F95VH001982",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/cb4719e94764.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F84VH002306",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9b04232e4f74.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F98VH000437",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e3962dc15c5d.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F93VH002564",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e97569476232.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F91VH002675",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/679511973a0a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F82VH001929",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/a212574600f1.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F89VH001927",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/2b0cdd14f87c.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
+      "vin": "2HGFE4F91VH002188",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/21dafd40f419.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 40855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid Sport",
+      "vin": "2HGFE4F89VH002303",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9323be4027a6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan LX",
       "vin": "2HGFE2F24VH101546",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e8d77de8cb1b.html",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/eec45d7b92a3.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
@@ -1557,179 +1183,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F98VH001765",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/990a19e29381.html",
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F24VH102034",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/1df5fe10a2a9.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
       "condition": "new",
-      "price": 40855.0,
+      "price": 31595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F88VH001840",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/d0f9959fc92d.html",
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F28VH101873",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/83b0da5e078c.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
       "condition": "new",
-      "price": 37355.0,
+      "price": 31595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F83VH000398",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e90d721d4cd6.html",
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F20VH101138",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/c60622754897.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
       "condition": "new",
-      "price": 37355.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F93VH001057",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/129b294623f6.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 40855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F93VH001138",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/c26e7f1c2dde.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 40305.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F89VH000406",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/a8363588e2ff.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 37355.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F83VH000353",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ec36565333da.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 36805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F98VH001054",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/16c5436a9e2c.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 40855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F82VH000392",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/7f171fe0591a.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 37355.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F85VH000421",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/7bce4b8aa43d.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 37355.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F88VH000381",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/e41b2c1beb86.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 37355.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F95VH001125",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9a8dc635e85b.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 40305.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F90VH001968",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/cdc24a959398.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 40855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport",
-      "vin": "2HGFE4F87VH001912",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b9118564ed82.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 37355.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sport Touring",
-      "vin": "2HGFE4F95VH001982",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/2eb37a7ee8e9.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 40855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H77VH200521",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/39a423c9659c.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51975.0,
+      "price": 31045.0,
       "price_currency": "CAD"
     },
     {
@@ -1909,28 +1392,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H77VH201734",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ad39752d96ec.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51975.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H9XVH204614",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9e43e29e4c4b.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 54475.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda CR-V Hybrid Touring",
       "vin": "2HKRS6H97VH205252",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b479ec5ff2ef.html",
@@ -1950,17 +1411,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 49175.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H70VH204846",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/cf8989e83697.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51975.0,
       "price_currency": "CAD"
     },
     {
@@ -2008,39 +1458,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda CR-V Hybrid Sport",
-      "vin": "2HKRS6H55VH205926",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/21d4ca17b402.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 48625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H78VH206408",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/069e875769c5.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51975.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H71VH206413",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/63eceb22dfc6.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51975.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda CR-V Hybrid EX-L",
       "vin": "2HKRS6H78VH206411",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/826cf3e589e5.html",
@@ -2049,17 +1466,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 51975.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H70VH206287",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/22af714a6d3a.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51425.0,
       "price_currency": "CAD"
     },
     {
@@ -2097,41 +1503,8 @@
     },
     {
       "name": "2027 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H9XVH208713",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/91aeb1ac781d.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 54475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid TrailSport",
-      "vin": "2HKRS6H65VH207250",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/bf15639cc068.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 50575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring",
       "vin": "2HKRS6H97VH207860",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/2d1b1450f2d7.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 54475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H98VH208712",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/0afd7c911cce.html",
       "year": 2027,
       "make": "Honda",
       "model": "CR-V",
@@ -2143,17 +1516,6 @@
       "name": "2027 Honda CR-V Hybrid EX-L",
       "vin": "2HKRS6H73VH208471",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b52d1bb3e3fe.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 51975.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H77VH208229",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ff84526dc5f7.html",
       "year": 2027,
       "make": "Honda",
       "model": "CR-V",
@@ -2251,13 +1613,167 @@
     },
     {
       "name": "2027 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H90VH204167",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/0b4019b5354d.html",
+      "vin": "2HKRS6H99VH207858",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/510a1539b26e.html",
       "year": 2027,
       "make": "Honda",
       "model": "CR-V",
       "condition": "new",
       "price": 54475.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H57VH209699",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/8bb1f26cc764.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H55VH209684",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/8f771036c13c.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H54VH209353",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/268260c11450.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 48625.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H79VH209995",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ca1cac6c1fd6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 51975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H78VH209986",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ab469356b3ed.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 51975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H57VH209704",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/7ab8206c3a6a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H76VH201840",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/9f275e107d2f.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 51425.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H91VH205764",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/ebb2d879bcb9.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 53925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H9XVH209232",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/001f5b97d66b.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 54475.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H56VH208639",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/24921ee69905.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid EX-L",
+      "vin": "2HKRS6H7XVH210945",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/20513afa3eba.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 51975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H58VH210585",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/d7681a2d7cd2.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H56VH210603",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/2c3796b93640.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid Sport",
+      "vin": "2HKRS6H56VH210598",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/d106352d4731.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49175.0,
       "price_currency": "CAD"
     },
     {
@@ -2269,28 +1785,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 46650.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V LX",
-      "vin": "2HKRS3H25VH000028",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b6ba0f89fff6.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 39700.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V LX",
-      "vin": "2HKRS4H2XVH100812",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/502d8d4753cd.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 43050.0,
       "price_currency": "CAD"
     },
     {
@@ -2378,7 +1872,7 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "new",
-      "price": 39075.0,
+      "price": 39175.0,
       "price_currency": "CAD"
     },
     {
@@ -2389,7 +1883,7 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "new",
-      "price": 38525.0,
+      "price": 38625.0,
       "price_currency": "CAD"
     },
     {
@@ -2404,75 +1898,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V Sport",
-      "vin": "3CZRZ2H58VM101052",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/5428830a6bdb.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 39075.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V Sport",
-      "vin": "3CZRZ2H56VM101048",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/f3bba9e2680d.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 39075.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V Sport",
-      "vin": "3CZRZ2H52VM102780",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/c3b5f844b971.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 38075.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V EX-L",
-      "vin": "3CZRZ2H76VM101472",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/4a8904d2c32a.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V EX-L",
-      "vin": "3CZRZ2H73VM101817",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/bc1219a5dcfb.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41875.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda HR-V EX-L",
       "vin": "3CZRZ2H70VM102245",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/d99747a853ab.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V EX-L",
-      "vin": "3CZRZ2H74VM102295",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/6f31d21f56cd.html",
       "year": 2027,
       "make": "Honda",
       "model": "HR-V",
@@ -2536,17 +1964,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V EX-L",
-      "vin": "3CZRZ2H70VM104108",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/5c2f11426268.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 41975.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda HR-V Sport",
       "vin": "3CZRZ2H52VM103573",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/b7ced6be96ec.html",
@@ -2602,6 +2019,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Honda HR-V EX-L",
+      "vin": "3CZRZ2H71VM102433",
+      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/8e8d06cdf2f7.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 41975.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Honda Odyssey Sport-L",
       "vin": "5FNRL6H7XVB500386",
       "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/0e43259a7f1c.html",
@@ -2632,17 +2060,6 @@
       "model": "Odyssey",
       "condition": "new",
       "price": 65395.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Odyssey Sport-L",
-      "vin": "5FNRL6H79VB500993",
-      "url": "https://willyml1979-dotcom.github.io/destination-burnaby-honda-happy-honda-mirror/new/36cef8a8f5c7.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Odyssey",
-      "condition": "new",
-      "price": -1500.0,
       "price_currency": "CAD"
     },
     {
